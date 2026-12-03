@@ -1,0 +1,806 @@
+fileFormatVersion: 2
+guid: d070fad3a384b9943b70e5cb549e79a4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3915191717485469913
+    second: jugador_0
+  - first:
+      213: 9119683274206726423
+    second: jugador_1
+  - first:
+      213: -6318680692269976413
+    second: jugador_2
+  - first:
+      213: 1209447861861110585
+    second: jugador_3
+  - first:
+      213: 6369360930822068815
+    second: jugador_4
+  - first:
+      213: -618375813474105614
+    second: jugador_5
+  - first:
+      213: 7297766961742778848
+    second: jugador_6
+  - first:
+      213: -8294001798025769135
+    second: jugador_7
+  - first:
+      213: -1435800571882598187
+    second: jugador_8
+  - first:
+      213: 7059537130491487888
+    second: jugador_9
+  - first:
+      213: 1734020334197193080
+    second: jugador_10
+  - first:
+      213: 4538355056849156336
+    second: jugador_11
+  - first:
+      213: 6491054391552168408
+    second: jugador_12
+  - first:
+      213: 8429994324923212064
+    second: jugador_13
+  - first:
+      213: 6270873201877475478
+    second: jugador_14
+  - first:
+      213: 2924869517608708379
+    second: jugador_15
+  - first:
+      213: 7691782890729656759
+    second: jugador_16
+  - first:
+      213: -6521970700095726179
+    second: jugador_17
+  - first:
+      213: 2194414897134015573
+    second: jugador_18
+  - first:
+      213: 1718545452157086462
+    second: jugador_19
+  - first:
+      213: -6975895182107019713
+    second: jugador_20
+  - first:
+      213: 765699062569554031
+    second: jugador_21
+  - first:
+      213: -5594276337963939133
+    second: jugador_22
+  - first:
+      213: -2099058639786702980
+    second: jugador_23
+  - first:
+      213: -7388675310468984837
+    second: jugador_24
+  - first:
+      213: 8258952173840274122
+    second: jugador_25
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: jugador_0
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 3679
+        width: 226
+        height: 370
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d0e54c9f1e855630800000000000000
+      internalID: 3915191717485469913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jugador_1
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 2927
+        width: 250
+        height: 458
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 719c927ae9f9f8e70800000000000000
+      internalID: 9119683274206726423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jugador_2
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 2927
+        width: 258
+        height: 458
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a4f02063698f48a0800000000000000
+      internalID: -6318680692269976413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jugador_3
+      rect:
+        serializedVersion: 2
+        x: 759
+        y: 2935
+        width: 306
+        height: 442
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93356942c62d8c010800000000000000
+      internalID: 1209447861861110585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jugador_4
+      rect:
+        serializedVersion: 2
+        x: 1111
+        y: 2911
+        width: 274
+        height: 458
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4a96ef2504846850800000000000000
+      internalID: 6369360930822068815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jugador_5
+      rect:
+        serializedVersion: 2
+        x: 1439
+        y: 2935
+        width: 266
+        height: 434
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f6ce2459761b67f0800000000000000
+      internalID: -618375813474105614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jugador_6
+      rect:
+        serializedVersion: 2
+        x: 1759
+        y: 2935
+        width: 290
+        height: 442
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e19240f260e64560800000000000000
+      internalID: 7297766961742778848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jugador_7
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 2447
+        width: 330
+        height: 370
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15f0936ee49c5ec80800000000000000
+      internalID: -8294001798025769135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jugador_8
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 2543
+        width: 74
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d092a0bcf2031ce0800000000000000
+      internalID: -1435800571882598187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jugador_9
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 2471
+        width: 330
+        height: 346
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09620adfd9388f160800000000000000
+      internalID: 7059537130491487888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jugador_10
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 2463
+        width: 434
+        height: 427
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 879b0258e4a701810800000000000000
+      internalID: 1734020334197193080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jugador_11
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 1999
+        width: 349
+        height: 436
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f8771401e97bfe30800000000000000
+      internalID: 4538355056849156336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jugador_12
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 2015
+        width: 298
+        height: 423
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d1d43af39bd41a50800000000000000
+      internalID: 6491054391552168408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jugador_13
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 2039
+        width: 258
+        height: 386
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0216b9bac2b5df470800000000000000
+      internalID: 8429994324923212064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jugador_14
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 1551
+        width: 306
+        height: 434
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6906c6dd3fd960750800000000000000
+      internalID: 6270873201877475478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jugador_15
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 1535
+        width: 449
+        height: 434
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b196f636459379820800000000000000
+      internalID: 2924869517608708379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jugador_16
+      rect:
+        serializedVersion: 2
+        x: 815
+        y: 1559
+        width: 370
+        height: 426
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b15e5b49c3beba60800000000000000
+      internalID: 7691782890729656759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jugador_17
+      rect:
+        serializedVersion: 2
+        x: 1207
+        y: 1535
+        width: 338
+        height: 458
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9dd941043e4d75a0800000000000000
+      internalID: -6521970700095726179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jugador_18
+      rect:
+        serializedVersion: 2
+        x: 1559
+        y: 1551
+        width: 434
+        height: 434
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5549f71f8b0247e10800000000000000
+      internalID: 2194414897134015573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jugador_19
+      rect:
+        serializedVersion: 2
+        x: 2015
+        y: 1543
+        width: 370
+        height: 410
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efaaf26cbff79d710800000000000000
+      internalID: 1718545452157086462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jugador_20
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 1103
+        width: 394
+        height: 426
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f36f620ba44a03f90800000000000000
+      internalID: -6975895182107019713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jugador_21
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 1095
+        width: 410
+        height: 394
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f60de459d3f40aa00800000000000000
+      internalID: 765699062569554031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jugador_22
+      rect:
+        serializedVersion: 2
+        x: 1023
+        y: 1087
+        width: 418
+        height: 442
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ca49447f432d52b0800000000000000
+      internalID: -5594276337963939133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jugador_23
+      rect:
+        serializedVersion: 2
+        x: 1559
+        y: 1111
+        width: 394
+        height: 410
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c778cc4d945aed2e0800000000000000
+      internalID: -2099058639786702980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jugador_24
+      rect:
+        serializedVersion: 2
+        x: 2031
+        y: 1111
+        width: 410
+        height: 418
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bff0cc6b3f6267990800000000000000
+      internalID: -7388675310468984837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jugador_25
+      rect:
+        serializedVersion: 2
+        x: 967
+        y: 455
+        width: 18
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac290ba8e31bd9270800000000000000
+      internalID: 8258952173840274122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 9516118179fd8ed439c8f8942234ca4f
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      jugador_0: 3915191717485469913
+      jugador_1: 9119683274206726423
+      jugador_10: 1734020334197193080
+      jugador_11: 4538355056849156336
+      jugador_12: 6491054391552168408
+      jugador_13: 8429994324923212064
+      jugador_14: 6270873201877475478
+      jugador_15: 2924869517608708379
+      jugador_16: 7691782890729656759
+      jugador_17: -6521970700095726179
+      jugador_18: 2194414897134015573
+      jugador_19: 1718545452157086462
+      jugador_2: -6318680692269976413
+      jugador_20: -6975895182107019713
+      jugador_21: 765699062569554031
+      jugador_22: -5594276337963939133
+      jugador_23: -2099058639786702980
+      jugador_24: -7388675310468984837
+      jugador_25: 8258952173840274122
+      jugador_3: 1209447861861110585
+      jugador_4: 6369360930822068815
+      jugador_5: -618375813474105614
+      jugador_6: 7297766961742778848
+      jugador_7: -8294001798025769135
+      jugador_8: -1435800571882598187
+      jugador_9: 7059537130491487888
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

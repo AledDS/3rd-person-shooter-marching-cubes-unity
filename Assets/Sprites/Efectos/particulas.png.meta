@@ -1,0 +1,1794 @@
+fileFormatVersion: 2
+guid: 2f8ddfc5fca81124fae1c9d9d78e41f2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7989876606195574380
+    second: particulas_0
+  - first:
+      213: 844776168680845736
+    second: particulas_1
+  - first:
+      213: -2109862678735557678
+    second: particulas_2
+  - first:
+      213: 4907988311298236210
+    second: particulas_3
+  - first:
+      213: -7647811572372462118
+    second: particulas_4
+  - first:
+      213: 3754496844571351421
+    second: particulas_5
+  - first:
+      213: -873656050298382805
+    second: particulas_6
+  - first:
+      213: -6068883768396875855
+    second: particulas_7
+  - first:
+      213: -2370607750347976109
+    second: particulas_8
+  - first:
+      213: 7078031921557099874
+    second: particulas_9
+  - first:
+      213: 6102978755715417159
+    second: particulas_10
+  - first:
+      213: -657537404688862019
+    second: particulas_11
+  - first:
+      213: -7797927850889607143
+    second: particulas_12
+  - first:
+      213: -169783694657548544
+    second: particulas_13
+  - first:
+      213: 8895616984716655006
+    second: particulas_14
+  - first:
+      213: 4502881312457449498
+    second: particulas_15
+  - first:
+      213: -3333185509696482229
+    second: particulas_16
+  - first:
+      213: -8432118981930266541
+    second: particulas_17
+  - first:
+      213: -1345967842486415482
+    second: particulas_18
+  - first:
+      213: -8604095104487166715
+    second: particulas_19
+  - first:
+      213: 4213112433150664599
+    second: particulas_20
+  - first:
+      213: -3613326050571400423
+    second: particulas_21
+  - first:
+      213: -813645430980633929
+    second: particulas_22
+  - first:
+      213: -2339279723824568227
+    second: particulas_23
+  - first:
+      213: -7491189288873244789
+    second: particulas_24
+  - first:
+      213: 2621204813519678802
+    second: particulas_25
+  - first:
+      213: -3666044493743261919
+    second: particulas_26
+  - first:
+      213: 8051878978106816990
+    second: particulas_27
+  - first:
+      213: -1689890282102585214
+    second: particulas_28
+  - first:
+      213: 5803720711899537798
+    second: particulas_29
+  - first:
+      213: -3760953690655737152
+    second: particulas_30
+  - first:
+      213: -1763197386204032237
+    second: particulas_31
+  - first:
+      213: -8525800413923666694
+    second: particulas_32
+  - first:
+      213: 3019941246568664444
+    second: particulas_33
+  - first:
+      213: 6210563322464150796
+    second: particulas_34
+  - first:
+      213: -3766643734197896907
+    second: particulas_35
+  - first:
+      213: 4096835266266413784
+    second: particulas_36
+  - first:
+      213: -2017449747900512460
+    second: particulas_37
+  - first:
+      213: -7942499116104040674
+    second: particulas_38
+  - first:
+      213: -6551679046614259774
+    second: particulas_39
+  - first:
+      213: -7219463614583903233
+    second: particulas_40
+  - first:
+      213: 2291171761730091007
+    second: particulas_41
+  - first:
+      213: -2392507644088023574
+    second: particulas_42
+  - first:
+      213: -5277233265118513786
+    second: particulas_43
+  - first:
+      213: 2084201826207641
+    second: particulas_44
+  - first:
+      213: 428333245077135962
+    second: particulas_45
+  - first:
+      213: -80701522632016563
+    second: particulas_46
+  - first:
+      213: 1767756930277597707
+    second: particulas_47
+  - first:
+      213: 3982158913779222690
+    second: particulas_48
+  - first:
+      213: 7610704583829292930
+    second: particulas_49
+  - first:
+      213: -159324667424223431
+    second: particulas_50
+  - first:
+      213: -1743737485569944393
+    second: particulas_51
+  - first:
+      213: -7955496575314554770
+    second: particulas_52
+  - first:
+      213: 1754576125987115651
+    second: particulas_53
+  - first:
+      213: 8661584630654837453
+    second: particulas_54
+  - first:
+      213: -367048332367223755
+    second: particulas_55
+  - first:
+      213: 751683335785317549
+    second: particulas_56
+  - first:
+      213: -8461316726664844605
+    second: particulas_57
+  - first:
+      213: 4457531798252138905
+    second: particulas_58
+  - first:
+      213: 7932787092636541849
+    second: particulas_59
+  - first:
+      213: -8573483957565636044
+    second: particulas_60
+  - first:
+      213: -5416440105237670021
+    second: particulas_61
+  - first:
+      213: -8016024712965019735
+    second: particulas_62
+  - first:
+      213: -3287940819051495539
+    second: particulas_63
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: particulas_0
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 2162
+        width: 44
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49952801f814e1190800000000000000
+      internalID: -7989876606195574380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: particulas_1
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 2190
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a1ffe8137f39bb00800000000000000
+      internalID: 844776168680845736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: particulas_2
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 2197
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dbec1d721348b2e0800000000000000
+      internalID: -2109862678735557678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: particulas_3
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 2190
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23f53b09d5dac1440800000000000000
+      internalID: 4907988311298236210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: particulas_4
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 2190
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad52e9f05e38dd590800000000000000
+      internalID: -7647811572372462118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: particulas_5
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 2197
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d79100becf6aa1430800000000000000
+      internalID: 3754496844571351421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: particulas_6
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 2148
+        width: 149
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b26181a737620e3f0800000000000000
+      internalID: -873656050298382805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: particulas_7
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 2148
+        width: 72
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b7f191fd5ef6cba0800000000000000
+      internalID: -6068883768396875855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: particulas_8
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 2176
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35298b2afc8e91fd0800000000000000
+      internalID: -2370607750347976109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: particulas_9
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 2169
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 265594918883a3260800000000000000
+      internalID: 7078031921557099874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: particulas_10
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 2162
+        width: 30
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7444c26e7d222b450800000000000000
+      internalID: 6102978755715417159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: particulas_11
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 2176
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db4fcf6d635ffd6f0800000000000000
+      internalID: -657537404688862019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: particulas_12
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 2169
+        width: 44
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 918899f4fe138c390800000000000000
+      internalID: -7797927850889607143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: particulas_13
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 2169
+        width: 37
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00f884711aec4adf0800000000000000
+      internalID: -169783694657548544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: particulas_14
+      rect:
+        serializedVersion: 2
+        x: 755
+        y: 2162
+        width: 23
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e99b7ff3484937b70800000000000000
+      internalID: 8895616984716655006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: particulas_15
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 2169
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1065c642b27d7e30800000000000000
+      internalID: 4502881312457449498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: particulas_16
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 2169
+        width: 44
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b44df0c50752eb1d0800000000000000
+      internalID: -3333185509696482229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: particulas_17
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 2169
+        width: 37
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 350d73216781bfa80800000000000000
+      internalID: -8432118981930266541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: particulas_18
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 2141
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68f8f75e069225de0800000000000000
+      internalID: -1345967842486415482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: particulas_19
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 2148
+        width: 23
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50d6d53c61d189880800000000000000
+      internalID: -8604095104487166715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: particulas_20
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 2148
+        width: 23
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79f1ab89f6bf77a30800000000000000
+      internalID: 4213112433150664599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: particulas_21
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 2085
+        width: 37
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91bc60ae913eaddc0800000000000000
+      internalID: -3613326050571400423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: particulas_22
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 2120
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ba97499ac955b4f0800000000000000
+      internalID: -813645430980633929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: particulas_23
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 2106
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d58a9273c75398fd0800000000000000
+      internalID: -2339279723824568227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: particulas_24
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 2099
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b87cf732803f90890800000000000000
+      internalID: -7491189288873244789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: particulas_25
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 2120
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25d6261e3e3606420800000000000000
+      internalID: 2621204813519678802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: particulas_26
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 2078
+        width: 30
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 127f7abd4f79f1dc0800000000000000
+      internalID: -3666044493743261919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: particulas_27
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 2078
+        width: 37
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed9fd7815450ebf60800000000000000
+      internalID: 8051878978106816990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: particulas_28
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 2085
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28804e9edbd4c88e0800000000000000
+      internalID: -1689890282102585214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: particulas_29
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 2085
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6816950fc35fa8050800000000000000
+      internalID: 5803720711899537798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: particulas_30
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 2064
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ca35c37b886ecbc0800000000000000
+      internalID: -3760953690655737152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: particulas_31
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 2057
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 313596ea15dd787e0800000000000000
+      internalID: -1763197386204032237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: particulas_32
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 2036
+        width: 23
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af49336f1b54ea980800000000000000
+      internalID: -8525800413923666694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: particulas_33
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 2036
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7d864c309cf8e920800000000000000
+      internalID: 3019941246568664444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: particulas_34
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 2043
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c05ab82df6a503650800000000000000
+      internalID: 6210563322464150796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: particulas_35
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 2015
+        width: 23
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 539fea3fa713abbc0800000000000000
+      internalID: -3766643734197896907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: particulas_36
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 2029
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8da3a1df7f1ead830800000000000000
+      internalID: 4096835266266413784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: particulas_37
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 2029
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4374038a4249004e0800000000000000
+      internalID: -2017449747900512460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: particulas_38
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 2001
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1fb3c3922396c190800000000000000
+      internalID: -7942499116104040674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: particulas_39
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 1966
+        width: 79
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c7ef209e92c315a0800000000000000
+      internalID: -6551679046614259774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: particulas_40
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 1966
+        width: 86
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffb6ed7c7105fcb90800000000000000
+      internalID: -7219463614583903233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: particulas_41
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 1987
+        width: 37
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff7f3510490ebcf10800000000000000
+      internalID: 2291171761730091007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: particulas_42
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 2001
+        width: 37
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae50ab749fa1cced0800000000000000
+      internalID: -2392507644088023574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: particulas_43
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 1875
+        width: 142
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6857cbb2e4083c6b0800000000000000
+      internalID: -5277233265118513786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: particulas_44
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 1903
+        width: 142
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 997cd7d0297670000800000000000000
+      internalID: 2084201826207641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: particulas_45
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 1868
+        width: 100
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a52205621deb1f500800000000000000
+      internalID: 428333245077135962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: particulas_46
+      rect:
+        serializedVersion: 2
+        x: 1084
+        y: 1889
+        width: 72
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4d7faa846a41eef0800000000000000
+      internalID: -80701522632016563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: particulas_47
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 1861
+        width: 58
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b026e66ef85588810800000000000000
+      internalID: 1767756930277597707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: particulas_48
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 1854
+        width: 191
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a847f60f68734730800000000000000
+      internalID: 3982158913779222690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: particulas_49
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 1742
+        width: 37
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2870599ee77ae9960800000000000000
+      internalID: 7610704583829292930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: particulas_50
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 1749
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93fc8322f07f9cdf0800000000000000
+      internalID: -159324667424223431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: particulas_51
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 1735
+        width: 149
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b4121fdefffcc7e0800000000000000
+      internalID: -1743737485569944393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: particulas_52
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 1714
+        width: 191
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e601a88c306689190800000000000000
+      internalID: -7955496575314554770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: particulas_53
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 1693
+        width: 107
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 382d7d0c0b1895810800000000000000
+      internalID: 1754576125987115651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: particulas_54
+      rect:
+        serializedVersion: 2
+        x: 1035
+        y: 1749
+        width: 51
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc22a2e9451243870800000000000000
+      internalID: 8661584630654837453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: particulas_55
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 1721
+        width: 44
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5342ad58c7bf7eaf0800000000000000
+      internalID: -367048332367223755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: particulas_56
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 1714
+        width: 107
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da48015e2048e6a00800000000000000
+      internalID: 751683335785317549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: particulas_57
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 1581
+        width: 37
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ca221f544d539a80800000000000000
+      internalID: -8461316726664844605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: particulas_58
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 1539
+        width: 93
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 991b3d1bd855cdd30800000000000000
+      internalID: 4457531798252138905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: particulas_59
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 1532
+        width: 142
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 993a76fb4dbe61e60800000000000000
+      internalID: 7932787092636541849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: particulas_60
+      rect:
+        serializedVersion: 2
+        x: 566
+        y: 1539
+        width: 156
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4324acdc3cdd40980800000000000000
+      internalID: -8573483957565636044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: particulas_61
+      rect:
+        serializedVersion: 2
+        x: 846
+        y: 1525
+        width: 128
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b77112cfb60f4d4b0800000000000000
+      internalID: -5416440105237670021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: particulas_62
+      rect:
+        serializedVersion: 2
+        x: 1112
+        y: 1581
+        width: 65
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a7a7f88efb51c090800000000000000
+      internalID: -8016024712965019735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: particulas_63
+      rect:
+        serializedVersion: 2
+        x: 1287
+        y: 1623
+        width: 30
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8fbdedce33ee52d0800000000000000
+      internalID: -3287940819051495539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      particulas_0: -7989876606195574380
+      particulas_1: 844776168680845736
+      particulas_10: 6102978755715417159
+      particulas_11: -657537404688862019
+      particulas_12: -7797927850889607143
+      particulas_13: -169783694657548544
+      particulas_14: 8895616984716655006
+      particulas_15: 4502881312457449498
+      particulas_16: -3333185509696482229
+      particulas_17: -8432118981930266541
+      particulas_18: -1345967842486415482
+      particulas_19: -8604095104487166715
+      particulas_2: -2109862678735557678
+      particulas_20: 4213112433150664599
+      particulas_21: -3613326050571400423
+      particulas_22: -813645430980633929
+      particulas_23: -2339279723824568227
+      particulas_24: -7491189288873244789
+      particulas_25: 2621204813519678802
+      particulas_26: -3666044493743261919
+      particulas_27: 8051878978106816990
+      particulas_28: -1689890282102585214
+      particulas_29: 5803720711899537798
+      particulas_3: 4907988311298236210
+      particulas_30: -3760953690655737152
+      particulas_31: -1763197386204032237
+      particulas_32: -8525800413923666694
+      particulas_33: 3019941246568664444
+      particulas_34: 6210563322464150796
+      particulas_35: -3766643734197896907
+      particulas_36: 4096835266266413784
+      particulas_37: -2017449747900512460
+      particulas_38: -7942499116104040674
+      particulas_39: -6551679046614259774
+      particulas_4: -7647811572372462118
+      particulas_40: -7219463614583903233
+      particulas_41: 2291171761730091007
+      particulas_42: -2392507644088023574
+      particulas_43: -5277233265118513786
+      particulas_44: 2084201826207641
+      particulas_45: 428333245077135962
+      particulas_46: -80701522632016563
+      particulas_47: 1767756930277597707
+      particulas_48: 3982158913779222690
+      particulas_49: 7610704583829292930
+      particulas_5: 3754496844571351421
+      particulas_50: -159324667424223431
+      particulas_51: -1743737485569944393
+      particulas_52: -7955496575314554770
+      particulas_53: 1754576125987115651
+      particulas_54: 8661584630654837453
+      particulas_55: -367048332367223755
+      particulas_56: 751683335785317549
+      particulas_57: -8461316726664844605
+      particulas_58: 4457531798252138905
+      particulas_59: 7932787092636541849
+      particulas_6: -873656050298382805
+      particulas_60: -8573483957565636044
+      particulas_61: -5416440105237670021
+      particulas_62: -8016024712965019735
+      particulas_63: -3287940819051495539
+      particulas_7: -6068883768396875855
+      particulas_8: -2370607750347976109
+      particulas_9: 7078031921557099874
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

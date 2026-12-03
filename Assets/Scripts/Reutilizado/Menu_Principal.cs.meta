@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 92da46a1f1d042f42a764703c0b614e4
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - hoverSound: {instanceID: 0}
+  - clickSound: {instanceID: 0}
+  - flechita: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
